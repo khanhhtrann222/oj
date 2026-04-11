@@ -41,7 +41,7 @@ services:
       # - judger_debug=1
 
   oj-backend:
-    image: image: my-qduoj-backend:final
+    image: registry.cn-hongkong.aliyuncs.com/oj-image/backend:1.6.1
     restart: always
     depends_on:
       - oj-redis
